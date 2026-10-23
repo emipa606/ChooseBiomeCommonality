@@ -13,8 +13,6 @@ namespace ChooseBiomeCommonality;
 [StaticConstructorOnStartup]
 public static class Main
 {
-    private static List<BiomeDef> allBiomes;
-
     public static readonly Dictionary<string, string> BiomeWorkersDictionary;
 
     static Main()
@@ -66,16 +64,16 @@ public static class Main
     {
         get
         {
-            if (allBiomes == null || allBiomes.Count == 0)
+            if (field == null || field.Count == 0)
             {
-                allBiomes = (from biome in DefDatabase<BiomeDef>.AllDefsListForReading
+                field = (from biome in DefDatabase<BiomeDef>.AllDefsListForReading
                     orderby biome.label
                     select biome).ToList();
             }
 
-            return allBiomes;
+            return field;
         }
-        set => allBiomes = value;
+        set;
     }
 
     public static void LogMessage(string message, bool forced = false, bool warning = false)

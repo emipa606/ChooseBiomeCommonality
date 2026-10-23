@@ -53,13 +53,13 @@ public class ChooseBiomeCommonality_Mod : Mod
     /// <summary>
     ///     The settings-window
     /// </summary>
-    /// <param name="rect"></param>
-    public override void DoSettingsWindowContents(Rect rect)
+    /// <param name="inRect"></param>
+    public override void DoSettingsWindowContents(Rect inRect)
     {
-        base.DoSettingsWindowContents(rect);
+        base.DoSettingsWindowContents(inRect);
 
         listingStandard = new Listing_Standard();
-        listingStandard.Begin(rect);
+        listingStandard.Begin(inRect);
         var labelPoint = listingStandard.Label("CBC.resetall.label".Translate(), -1F,
             "CBC.resetall.tooltip".Translate());
         drawButton(() =>
@@ -90,16 +90,16 @@ public class ChooseBiomeCommonality_Mod : Mod
             Widgets.TextField(
                 new Rect(
                     lastLabel.position +
-                    new Vector2((rect.width / 2) - (searchSize.x / 2) - (buttonSize.x / 2), 0),
+                    new Vector2((inRect.width / 2) - (searchSize.x / 2) - (buttonSize.x / 2), 0),
                     searchSize),
                 searchText);
         TooltipHandler.TipRegion(new Rect(
-            lastLabel.position + new Vector2((rect.width / 2) - (searchSize.x / 2), 0),
+            lastLabel.position + new Vector2((inRect.width / 2) - (searchSize.x / 2), 0),
             searchSize), "CBC.search".Translate());
 
         listingStandard.End();
 
-        var scrollContainer = rect.ContractedBy(10);
+        var scrollContainer = inRect.ContractedBy(10);
         scrollContainer.height -= listingStandard.CurHeight;
         scrollContainer.y += listingStandard.CurHeight;
         Widgets.DrawBoxSolid(scrollContainer, Color.grey);

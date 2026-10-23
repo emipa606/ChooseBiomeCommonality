@@ -6,10 +6,10 @@ namespace ChooseBiomeCommonality;
 public class ChooseBiomeCommonality_Settings : ModSettings
 {
     public Dictionary<string, float> CustomCommonalities = new();
-    private List<string> customCommonalitiesKeys;
-    private List<float> customCommonalitiesValues;
 
     public bool VerboseLogging;
+    private List<string> customCommonalitiesKeys;
+    private List<float> customCommonalitiesValues;
 
     public override void ExposeData()
     {

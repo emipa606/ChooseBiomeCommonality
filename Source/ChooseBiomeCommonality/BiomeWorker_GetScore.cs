@@ -2,7 +2,7 @@ using ChooseBiomeCommonality.Settings;
 
 namespace ChooseBiomeCommonality;
 
-public class BiomeWorker_GetScore
+public static class BiomeWorker_GetScore
 {
     public static void Postfix(object __instance, ref float __result)
     {

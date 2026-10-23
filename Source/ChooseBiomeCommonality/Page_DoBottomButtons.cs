@@ -25,7 +25,7 @@ public static class Page_DoBottomButtons
         TooltipHandler.TipRegion(buttonRect, "CBC.configbiomes.tooltip".Translate());
     }
 
-    private class DialogSubModWindow : Window
+    private sealed class DialogSubModWindow : Window
     {
         private readonly Mod selMod;
 
