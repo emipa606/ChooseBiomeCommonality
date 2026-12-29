@@ -30,4 +30,4 @@ Since modding is just a hobby for me I expect no donations to keep modding. If y
 
  
 
-[![Image](https://img.shields.io/github/v/release/emipa606/ChooseBiomeCommonality?label=latest%20version&style=plastic&labelColor=0070cd&color=white)](https://steamcommunity.com/sharedfiles/filedetails/changelog/2582875043) | 1.6, Mod, 1.5, 1.3, 1.4
+[![Image](https://img.shields.io/github/v/release/emipa606/ChooseBiomeCommonality?label=latest%20version&style=plastic&labelColor=0070cd&color=white)](https://steamcommunity.com/sharedfiles/filedetails/changelog/2582875043) | biome diversity, world generation
